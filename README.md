@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,50:0f766e,100:f59e0b&text=Sandeep%20Sahu&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Student%20%7C%20Software%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Sandeep Sahu, Data Science Student and Software Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0f172a,50:0f766e,100:f59e0b&text=Sandeep%20Sahu&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20%7C%20Software%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Sandeep Sahu, Data Science and Software Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=14B8A6&center=true&vCenter=true&width=700&lines=I+build+full-stack+web+apps;I+add+AI+where+it+saves+people+time;Python+%C2%B7+SQL+%C2%B7+JavaScript+%C2%B7+Next.js;Open+to+internships+and+entry-level+roles" alt="Full-stack web apps, AI features, open to internships and entry-level roles" />
 
